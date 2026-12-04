@@ -4,6 +4,8 @@
 
 这个社区版在 SuperTux 0.7.0.1 的完整单人游戏中加入三关原创雪山路线。沿低处的山道可以到达终点，也可以跟随高处的金币跳上山脊，点亮每关的一盏隐藏信号灯。
 
+![灯火山径的三关实景，从黄昏雪道、木栈桥到星夜山顶](tools/lantern-run/preview.png)
+
 [下载 Windows 64 位便携版](https://github.com/EphemeraLtale/supertux/releases/tag/lantern-run-v1.0.0)。完整解压后，双击 `SuperTux-portable/run_supertux_portable.bat`，从「贡献的关卡 → 社区贡献的关卡」打开「灯火山径」。
 
 This community edition adds three original courses with a beacon hidden on each upper route. Open **Contrib Levels → Community Contrib Levels → Lantern Run** to play. Maps and their Simplified Chinese translation are in [data/levels/lantern-run](data/levels/lantern-run).
