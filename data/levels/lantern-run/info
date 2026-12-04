@@ -1,0 +1,7 @@
+(supertux-level-subset
+  (title (_ "Lantern Run"))
+  (description (_ "Three mountain crossings from sunset to starlight. Follow the trail or climb to light the hidden beacons."))
+  (levelset #t)
+  (contrib-type "community")
+  (hide-from-contribs #f)
+)

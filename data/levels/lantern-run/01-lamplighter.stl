@@ -1,0 +1,116 @@
+(supertux-level
+  (version 3)
+  (name (_ "The Lamplighter's Mile"))
+  (author "EphemeraLtale")
+  (license "CC-BY-SA 4.0 International")
+  (target-time 27)
+  (statistics (enable-coins #t) (enable-secrets #t))
+  (sector (name "main")
+    (tilemap (name "Trail scenery") (solid #f) (z-pos -12) (width 112) (height 23)
+      (tiles
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -49 0 141 142 -61 0
+        -7 0 141 142 -40 0 143 144 -61 0
+        -7 0 143 144 -103 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+      )
+    )
+    (tilemap (name "Trail") (solid #t) (z-pos 0) (width 112) (height 23)
+      (tiles
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -112 0
+        -30 0 2072 -4 2073 2074 -76 0
+        -112 0
+        -21 0 2072 -5 2073 2074 -10 0 2072 -3 2073 2074 -23 0 2072 2073 2073 2074 -6 0 2072 -3 2073 2074 -31 0
+        -35 0 7 -5 8 9 -40 0 7 -10 8 9 -18 0
+        -14 0 2072 -4 2073 2074 0 0 7 -12 8 13 -5 14 15 -14 8 9 -3 0 2072 -3 2073 2074 -7 0 7 0 7 -7 8 13 -10 14 15 -18 8
+        -22 8 13 -12 14 -7 11 -14 14 15 -15 8 13 0 13 -7 14 -12 11 -18 14
+        -22 14 -35 11 -15 14 12 0 10 -37 11
+        -72 11 12 0 10 -37 11
+        -72 11 12 0 10 -37 11
+        -72 11 12 0 10 -37 11
+        -72 11 12 0 10 -37 11
+      )
+    )
+    (camera (name "Camera") (mode "normal"))
+    (spawnpoint (name "main") (x 96) (y 528))
+    (firefly  (x 1664) (y 512))
+    (sequencetrigger (sequence "endsequence") (width 32) (height 736) (x 3136) (y 0))
+    (sequencetrigger (sequence "stoptux") (width 96) (height 736) (x 3488) (y 0))
+    (decal (z-pos -8) (sprite "images/decal/misc/flag.sprite") (x 3136) (y 512))
+    (decal (sprite "images/decal/snow/igloo_bg.png") (z-pos -35) (x 6) (y 381))
+    (decal (sprite "images/tiles/doodads/iceshrub.png") (z-pos -35) (x 352) (y 448))
+    (decal (sprite "images/tiles/snow/snowy_tree2.png") (z-pos -35) (x 736) (y 128))
+    (decal (sprite "images/decal/snow/snowman1.png") (z-pos -35) (x 1504) (y 448))
+    (decal (sprite "images/tiles/snow/snowy_tree1.png") (z-pos -35) (x 1984) (y 160))
+    (decal (sprite "images/tiles/doodads/iceshrub.png") (z-pos -35) (x 2432) (y 416))
+    (decal (sprite "images/tiles/snow/snowy_tree3.png") (z-pos -35) (x 3264) (y 128))
+    (infoblock (message (_ "The lower trail leads home. Follow the high coins and touch the dark lantern to light the ridge.")) (x 288) (y 480))
+    (torch (burning #t) (color 1 0.72 0.36) (x 384) (y 476))
+    (torch (burning #t) (color 1 0.72 0.36) (x 1376) (y 444))
+    (torch (burning #t) (color 1 0.72 0.36) (x 1824) (y 476))
+    (torch (burning #t) (color 1 0.72 0.36) (x 2944) (y 412))
+    (coin  (x 256) (y 544))
+    (coin  (x 320) (y 544))
+    (coin  (x 384) (y 544))
+    (coin  (x 512) (y 480))
+    (coin  (x 576) (y 480))
+    (coin  (x 640) (y 432))
+    (coin  (x 736) (y 416))
+    (coin  (x 800) (y 416))
+    (coin  (x 896) (y 368))
+    (coin  (x 992) (y 352))
+    (coin  (x 1056) (y 352))
+    (coin  (x 1184) (y 368))
+    (coin  (x 1280) (y 416))
+    (coin  (x 1472) (y 512))
+    (coin  (x 1536) (y 512))
+    (coin  (x 1984) (y 480))
+    (coin  (x 2048) (y 480))
+    (coin  (x 2144) (y 416))
+    (coin  (x 2208) (y 416))
+    (coin  (x 2272) (y 464))
+    (coin  (x 2336) (y 448))
+    (coin  (x 2400) (y 464))
+    (coin  (x 2496) (y 416))
+    (coin  (x 2752) (y 480))
+    (coin  (x 2816) (y 480))
+    (coin  (x 2880) (y 480))
+    (torch (burning #f) (color 1 0.72 0.36) (x 1088) (y 284))
+    (secretarea (width 16) (height 96) (message (_ "The ridge lantern is lit!")) (x 1088) (y 288))
+    (snowball (direction "left") (x 2688) (y 480))
+    (ambient-light (color 0.95 0.91 0.91))
+    (gradient (top_color 0.42 0.51 0.86) (bottom_color 1 0.76 0.52))
+    (background (image "images/background/antarctic/snow_panorama.png") (image-top "images/background/misc/transparent_up.png") (alignment "bottom") (color 0.98 0.83 0.79) (speed 0.16) (z-pos -250))
+    (background (image "images/background/antarctic/snowy_trees.png") (image-top "images/background/misc/transparent_up.png") (image-bottom "images/background/antarctic/snow_bottom.png") (color 0.89 0.83 0.85) (speed 0.38) (z-pos -210))
+    (music (file "music/antarctic/sunset.music"))
+  )
+)

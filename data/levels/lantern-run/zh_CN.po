@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Lantern Run 1.0\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Lantern Run"
+msgstr "灯火山径"
+
+msgid "Three mountain crossings from sunset to starlight. Follow the trail or climb to light the hidden beacons."
+msgstr "从落日走到星夜，翻越三段山径。沿雪道可以通关，登上高处还能点亮隐藏的信号灯。"
+
+msgid "The lower trail leads home. Follow the high coins and touch the dark lantern to light the ridge."
+msgstr "下方的雪道通往终点。想点灯的话，就沿着高处的金币走，碰一下熄灭的灯柱。"
+
+msgid "The ridge lantern is lit!"
+msgstr "山脊的信号灯亮了！"
+
+msgid "The Lamplighter's Mile"
+msgstr "点灯人的小径"
+
+msgid "A light above the trestle!"
+msgstr "栈桥高处的信号灯亮了！"
+
+msgid "Trestle Switchback"
+msgstr "栈桥折返谷"
+
+msgid "All the way to the summit!"
+msgstr "你点亮了山顶的最后一盏灯！"
+
+msgid "The Last Light"
+msgstr "最后一盏灯"

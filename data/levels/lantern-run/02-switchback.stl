@@ -1,0 +1,132 @@
+(supertux-level
+  (version 3)
+  (name (_ "Trestle Switchback"))
+  (author "EphemeraLtale")
+  (license "CC-BY-SA 4.0 International")
+  (target-time 30)
+  (statistics (enable-coins #t) (enable-secrets #t))
+  (sector (name "main")
+    (tilemap (name "Trail scenery") (solid #f) (z-pos -12) (width 121) (height 23)
+      (tiles
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -73 0 4368 -4 4369 4370 -5 0 1612 1613 -35 0
+        -74 0 4391 -9 0 1614 1615 -35 0
+        -29 0 4368 -5 4369 4370 -38 0 4391 -6 0 4368 -4 4369 4370 -34 0
+        -19 0 4368 -6 4369 4370 -3 0 4391 -43 0 4391 -7 0 4391 -38 0
+        -20 0 4391 -4 0 4391 -4 0 4391 -7 0 4368 -3 4369 4370 -29 0 4368 4369 4391 -3 4369 4370 -3 0 4391 -7 0 4368 4369 4369 4370 -27 0
+        -9 0 141 142 0 4368 -3 4369 4370 -3 0 4391 -4 0 4391 -4 0 4391 -8 0 4391 -15 0 141 142 -16 0 4391 4391 -7 0 4391 -8 0 4391 -4 0 4368 4369 4369 4370 -21 0
+        -9 0 143 144 0 0 4391 -6 0 4391 -4 0 4391 -4 0 4391 -8 0 4391 -15 0 143 144 -9 0 4368 -3 4369 4370 0 0 4391 4391 -7 0 4391 -8 0 4391 -5 0 4391 -23 0
+        -20 0 4391 -4 0 4391 -4 0 4391 -8 0 4391 -27 0 4391 -5 0 4391 4391 -7 0 4391 -8 0 4391 -5 0 4391 -23 0
+        -25 0 4391 -4 0 4391 -8 0 4391 -33 0 4391 4391 -7 0 4391 -8 0 4391 -29 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+      )
+    )
+    (tilemap (name "Trail") (solid #t) (z-pos 0) (width 121) (height 23)
+      (tiles
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -121 0
+        -73 0 -6 359 -42 0
+        -121 0
+        -29 0 -7 359 -45 0 -6 359 -34 0
+        -19 0 -8 359 -94 0
+        -38 0 -5 359 -29 0 -7 359 -11 0 -4 359 -27 0
+        -12 0 -5 359 -79 0 -4 359 -21 0
+        -14 8 9 -34 0 7 -11 8 9 -4 0 -5 359 -33 0 7 -16 8
+        -14 14 15 -7 8 9 -17 0 7 -4 8 9 0 7 8 13 -11 14 15 -7 8 9 -24 0 7 -9 8 13 -16 14
+        -15 11 -7 14 15 -17 8 13 -4 14 15 0 13 14 -13 11 -7 14 15 -13 8 9 0 0 7 -7 8 13 -9 14 -17 11
+        -23 11 -17 14 -5 11 12 0 10 -22 11 -13 14 15 0 0 13 -7 14 -27 11
+        -45 11 12 0 10 -35 11 12 0 0 10 -34 11
+        -45 11 12 0 10 -35 11 12 0 0 10 -34 11
+        -45 11 12 0 10 -35 11 12 0 0 10 -34 11
+      )
+    )
+    (camera (name "Camera") (mode "normal"))
+    (spawnpoint (name "main") (x 96) (y 496))
+    (firefly  (x 1856) (y 512))
+    (sequencetrigger (sequence "endsequence") (width 32) (height 736) (x 3424) (y 0))
+    (sequencetrigger (sequence "stoptux") (width 96) (height 736) (x 3776) (y 0))
+    (decal (z-pos -8) (sprite "images/decal/misc/flag.sprite") (x 3424) (y 512))
+    (decal (sprite "images/tiles/snow/snowy_tree3.png") (z-pos -35) (x 0) (y 128))
+    (decal (sprite "images/tiles/doodads/iceshrub.png") (z-pos -35) (x 736) (y 480))
+    (decal (sprite "images/decal/snow/snowman4.png") (z-pos -35) (x 1728) (y 448))
+    (decal (sprite "images/tiles/snow/snowy_tree2.png") (z-pos -35) (x 2016) (y 160))
+    (decal (sprite "images/tiles/doodads/iceshrub.png") (z-pos -35) (x 2944) (y 480))
+    (decal (sprite "images/decal/misc/Antena1.png") (z-pos -35) (x 3552) (y 352))
+    (torch (burning #t) (color 1 0.72 0.36) (x 224) (y 444))
+    (torch (burning #t) (color 1 0.72 0.36) (x 1088) (y 508))
+    (torch (burning #t) (color 1 0.72 0.36) (x 1632) (y 444))
+    (torch (burning #t) (color 1 0.72 0.36) (x 2368) (y 508))
+    (torch (burning #t) (color 1 0.72 0.36) (x 3072) (y 476))
+    (coin  (x 160) (y 512))
+    (coin  (x 224) (y 512))
+    (coin  (x 288) (y 512))
+    (coin  (x 416) (y 448))
+    (coin  (x 480) (y 448))
+    (coin  (x 640) (y 384))
+    (coin  (x 704) (y 384))
+    (coin  (x 768) (y 384))
+    (coin  (x 864) (y 352))
+    (coin  (x 960) (y 352))
+    (coin  (x 1024) (y 352))
+    (coin  (x 1168) (y 368))
+    (coin  (x 1280) (y 416))
+    (coin  (x 1408) (y 512))
+    (coin  (x 1472) (y 480))
+    (coin  (x 1536) (y 512))
+    (coin  (x 736) (y 576))
+    (coin  (x 800) (y 576))
+    (coin  (x 864) (y 576))
+    (coin  (x 1088) (y 576))
+    (coin  (x 1152) (y 576))
+    (coin  (x 1216) (y 576))
+    (coin  (x 1920) (y 512))
+    (coin  (x 1984) (y 512))
+    (coin  (x 2048) (y 512))
+    (coin  (x 2144) (y 480))
+    (coin  (x 2208) (y 480))
+    (coin  (x 2368) (y 416))
+    (coin  (x 2432) (y 416))
+    (coin  (x 2496) (y 416))
+    (coin  (x 2624) (y 352))
+    (coin  (x 2688) (y 352))
+    (coin  (x 2624) (y 544))
+    (coin  (x 2704) (y 512))
+    (coin  (x 2784) (y 544))
+    (coin  (x 2912) (y 416))
+    (coin  (x 2976) (y 416))
+    (coin  (x 3200) (y 512))
+    (coin  (x 3264) (y 512))
+    (coin  (x 2560) (y 288))
+    (coin  (x 2496) (y 288))
+    (coin  (x 2432) (y 288))
+    (torch (burning #f) (color 1 0.72 0.36) (x 2368) (y 220))
+    (secretarea (width 16) (height 96) (message (_ "A light above the trestle!")) (x 2368) (y 224))
+    (snowball (direction "right") (x 1216) (y 576))
+    (snowball (direction "left") (x 3008) (y 544))
+    (ambient-light (color 0.87 0.91 1))
+    (gradient (top_color 0.22 0.30 0.54) (bottom_color 0.92 0.68 0.60))
+    (background (image "images/background/antarctic/snow_panorama.png") (image-top "images/background/misc/transparent_up.png") (alignment "bottom") (color 0.74 0.76 0.90) (speed 0.16) (z-pos -250))
+    (background (image "images/background/antarctic/snowy_trees.png") (image-top "images/background/misc/transparent_up.png") (image-bottom "images/background/antarctic/snow_bottom.png") (color 0.65 0.72 0.84) (speed 0.38) (z-pos -210))
+    (music (file "music/antarctic/glacier.music"))
+  )
+)

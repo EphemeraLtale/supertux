@@ -1,0 +1,30 @@
+SuperTux · 灯火山径（Lantern Run）
+
+把压缩包完整解压到可写入的文件夹。打开 SuperTux-portable，双击
+run_supertux_portable.bat。使用这个启动文件时，设置和进度都会保存在
+它旁边的 user 文件夹。换电脑时可以一起复制。
+
+游玩新增的三关
+
+  主菜单 → 贡献的关卡 → 社区贡献的关卡 → [灯火山径]
+  英文菜单为 Contrib Levels → Community Contrib Levels → [Lantern Run]。
+  在关卡列表里选择一关，按回车开始。
+
+  方向键 ← → 移动，空格跳跃，左 Ctrl 执行动作，Esc 暂停。
+  想玩原版主线，可以从主菜单选择「开始游戏」。两种玩法均可离线游玩。
+
+关于这个版本
+
+  EphemeraLtale 制作的 SuperTux 社区关卡集。本包使用 SuperTux 0.7.0.1
+  官方 Windows x64 便携版的原始程序与资源，并加入三张原创地图和简体中文
+  关卡文字。关卡文件在 data/levels/lantern-run 中，可用 SuperTux 编辑器打开。
+
+  新增关卡及译文采用 CC BY-SA 4.0 许可。
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+  SuperTux 由 SuperTux 团队及贡献者制作。游戏程序的许可证见 doc/LICENSE.txt，
+  美术、音乐等资源的作者与许可见随包说明和游戏内制作人员名单。
+
+  关卡源码及社区版本：https://github.com/EphemeraLtale/supertux
+  原版发行页：https://github.com/SuperTux/supertux/releases/tag/v0.7.0.1
+  对应的完整原版源码：https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-v0.7.0.1-Source.tar.gz

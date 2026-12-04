@@ -3,3 +3,5 @@
 *.sprite text=auto
 *.stf text=auto
 *.stwm text=auto
+data/levels/lantern-run/** text eol=lf
+tools/lantern-run/*.txt text eol=lf

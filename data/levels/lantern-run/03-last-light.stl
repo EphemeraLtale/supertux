@@ -1,0 +1,138 @@
+(supertux-level
+  (version 3)
+  (name (_ "The Last Light"))
+  (author "EphemeraLtale")
+  (license "CC-BY-SA 4.0 International")
+  (target-time 33)
+  (statistics (enable-coins #t) (enable-secrets #t))
+  (sector (name "main")
+    (tilemap (name "Trail scenery") (solid #f) (z-pos -12) (width 130) (height 23)
+      (tiles
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -59 0 141 142 -69 0
+        -9 0 141 142 -48 0 143 144 -69 0
+        -9 0 143 144 -119 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+      )
+    )
+    (tilemap (name "Trail") (solid #t) (z-pos 0) (width 130) (height 23)
+      (tiles
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -130 0
+        -88 0 2072 -4 2073 2074 -36 0
+        -130 0
+        -82 0 2072 2073 2073 2074 -10 0 2072 2073 2073 2074 -30 0
+        -28 0 2072 -3 2073 2074 -97 0
+        -35 0 2072 -4 2073 2074 -35 0 2072 2073 2073 2074 -23 0 2072 -3 2073 2074 -22 0
+        -22 0 2072 2073 2073 2074 -61 0 7 -9 8 9 -32 0
+        -32 0 7 -9 8 9 0 0 2072 -3 2073 2074 -20 0 2072 2073 2073 2074 0 0 7 9 0 0 7 -6 8 13 -9 14 15 -5 8 9 0 0 7 -4 8 9 -18 0
+        -16 0 2072 2073 2073 2074 0 0 7 -6 8 9 0 7 13 -9 14 15 -9 8 9 -9 0 7 -13 8 13 15 0 0 13 -6 14 -11 11 -5 14 15 0 0 13 -4 14 15 -18 8
+        -14 0 7 -7 8 13 -6 14 15 0 13 -11 11 -9 14 15 -9 8 13 -13 14 11 12 0 0 10 -22 11 12 0 0 10 -5 11 -18 14
+        -14 8 13 -7 14 -7 11 12 0 10 -21 11 -9 14 -15 11 12 0 0 10 -22 11 12 0 0 10 -23 11
+        -14 14 -15 11 12 0 10 -45 11 12 0 0 10 -22 11 12 0 0 10 -23 11
+        -29 11 12 0 10 -45 11 12 0 0 10 -22 11 12 0 0 10 -23 11
+        -29 11 12 0 10 -45 11 12 0 0 10 -22 11 12 0 0 10 -23 11
+        -29 11 12 0 10 -45 11 12 0 0 10 -22 11 12 0 0 10 -23 11
+      )
+    )
+    (camera (name "Camera") (mode "normal"))
+    (spawnpoint (name "main") (x 96) (y 560))
+    (firefly  (x 1984) (y 512))
+    (sequencetrigger (sequence "endsequence") (width 32) (height 736) (x 3712) (y 0))
+    (sequencetrigger (sequence "stoptux") (width 96) (height 736) (x 4064) (y 0))
+    (decal (z-pos -8) (sprite "images/decal/misc/flag.sprite") (x 3712) (y 512))
+    (decal (sprite "images/decal/snow/igloo_bg.png") (z-pos -35) (x 0) (y 413))
+    (decal (sprite "images/tiles/snow/snowy_tree1.png") (z-pos -35) (x 416) (y 192))
+    (decal (sprite "images/tiles/doodads/iceshrub.png") (z-pos -35) (x 1024) (y 384))
+    (decal (sprite "images/decal/snow/snowman5.png") (z-pos -35) (x 1824) (y 480))
+    (decal (sprite "images/tiles/snow/snowy_tree2.png") (z-pos -35) (x 2112) (y 128))
+    (decal (sprite "images/tiles/snow/snowy_tree3.png") (z-pos -35) (x 3168) (y 96))
+    (decal (sprite "images/decal/misc/Antena1.png") (z-pos -35) (x 3840) (y 352))
+    (torch (burning #t) (color 1 0.72 0.36) (x 192) (y 508))
+    (torch (burning #t) (color 1 0.72 0.36) (x 736) (y 444))
+    (torch (burning #t) (color 1 0.72 0.36) (x 1312) (y 412))
+    (torch (burning #t) (color 1 0.72 0.36) (x 1728) (y 476))
+    (torch (burning #t) (color 1 0.72 0.36) (x 2176) (y 444))
+    (torch (burning #t) (color 1 0.72 0.36) (x 2848) (y 380))
+    (torch (burning #t) (color 1 0.72 0.36) (x 3552) (y 412))
+    (coin  (x 256) (y 576))
+    (coin  (x 320) (y 576))
+    (coin  (x 384) (y 576))
+    (coin  (x 512) (y 480))
+    (coin  (x 576) (y 480))
+    (coin  (x 672) (y 432))
+    (coin  (x 736) (y 416))
+    (coin  (x 848) (y 352))
+    (coin  (x 928) (y 352))
+    (coin  (x 992) (y 352))
+    (coin  (x 1056) (y 336))
+    (coin  (x 1152) (y 384))
+    (coin  (x 1216) (y 384))
+    (coin  (x 1472) (y 448))
+    (coin  (x 1536) (y 448))
+    (coin  (x 896) (y 496))
+    (coin  (x 960) (y 464))
+    (coin  (x 1024) (y 464))
+    (coin  (x 1632) (y 512))
+    (coin  (x 1696) (y 512))
+    (coin  (x 2048) (y 512))
+    (coin  (x 2112) (y 512))
+    (coin  (x 2176) (y 512))
+    (coin  (x 2272) (y 448))
+    (coin  (x 2384) (y 400))
+    (coin  (x 2464) (y 384))
+    (coin  (x 2576) (y 336))
+    (coin  (x 2656) (y 320))
+    (coin  (x 2768) (y 256))
+    (coin  (x 2848) (y 256))
+    (coin  (x 2912) (y 256))
+    (coin  (x 3040) (y 272))
+    (coin  (x 3104) (y 320))
+    (coin  (x 3200) (y 336))
+    (coin  (x 3328) (y 384))
+    (coin  (x 3392) (y 384))
+    (coin  (x 2464) (y 480))
+    (coin  (x 2528) (y 448))
+    (coin  (x 2592) (y 480))
+    (coin  (x 3264) (y 464))
+    (coin  (x 3344) (y 448))
+    (coin  (x 3424) (y 464))
+    (coin  (x 3584) (y 512))
+    (coin  (x 3648) (y 512))
+    (torch (burning #f) (color 1 0.72 0.36) (x 2944) (y 188))
+    (secretarea (width 16) (height 96) (message (_ "All the way to the summit!")) (x 2944) (y 192))
+    (snowball (direction "right") (x 1440) (y 512))
+    (snowball (direction "left") (x 3136) (y 480))
+    (ambient-light (color 0.76 0.84 0.99))
+    (gradient (top_color 0.12 0.18 0.39) (bottom_color 0.36 0.49 0.67))
+    (background (image "images/background/misc/skybox_stars.png") (speed 0) (z-pos -290))
+    (background (image "images/background/antarctic/snow_panorama.png") (image-top "images/background/misc/transparent_up.png") (alignment "bottom") (color 0.47 0.57 0.78) (speed 0.16) (z-pos -250))
+    (background (image "images/background/antarctic/snowy_trees.png") (image-top "images/background/misc/transparent_up.png") (image-bottom "images/background/antarctic/snow_bottom.png") (color 0.39 0.53 0.70) (speed 0.38) (z-pos -210))
+    (music (file "music/antarctic/voc_night_alt.music"))
+  )
+)
